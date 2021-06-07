@@ -1,4 +1,5 @@
 **How to run icool from run_from_template.py**
+
 Required libraries: matplotlib, pandas, numpy
 
 Options to be passed:
